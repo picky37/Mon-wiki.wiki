@@ -1,0 +1,1 @@
+Section regroupant les pages concernant l'HTML.
